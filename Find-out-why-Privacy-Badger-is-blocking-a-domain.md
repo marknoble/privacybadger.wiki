@@ -14,6 +14,13 @@ Try toggling individual blocked domains to "allowed," then reload the page. Keep
 ![Accessing the Chrome background page](https://i.imgur.com/Mu79MVm.png)
 4. Select the Console tab
 
+### In Edge: 
+1. Navigate to `edge://extensions`
+2. Enable "Developer mode" in the left Extensions pane
+3. Click on the "background.html" link in Privacy Badger's box
+![Accessing the Edge background page](https://i.imgur.com/vfBAkFf.png)
+4. Select the Console tab
+
 ### In Firefox: 
 1. Navigate to `about:debugging`
 2. Click on "This Firefox"
